@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy - Bilingual Subtitles &amp; Instant Dictionary</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; color: #1e293b; line-height: 1.7; }
+    h1 { font-size: 26px; border-bottom: 2px solid #2563eb; padding-bottom: 8px; }
+    h2 { font-size: 18px; margin-top: 30px; color: #2563eb; }
+    p, li { margin: 8px 0; }
+    table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 14px; }
+    th, td { border: 1px solid #cbd5e1; padding: 8px 10px; text-align: left; vertical-align: top; }
+    th { background: #f1f5f9; }
+    .date { color: #64748b; font-size: 14px; }
+    code { background: #f1f5f9; padding: 1px 5px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy</h1>
+  <p class="date">Last updated: December 17, 2026</p>
+
+  <p><strong>Bilingual Subtitles &amp; Instant Dictionary</strong> ("the Extension") shows two subtitle lines on video sites and looks up words in a dictionary when you hover over them. This policy explains what data the Extension handles and where it goes.</p>
+
+  <h2>1. Summary</h2>
+  <ul>
+    <li>The Extension has <strong>no server of its own</strong>, no accounts, no analytics and no advertising.</li>
+    <li>It does <strong>not</strong> sell or share your data, and does not use it for anything other than the features described here.</li>
+    <li>To translate and define words it sends <strong>subtitle text and looked-up words</strong> to the third-party services listed in section 3.</li>
+    <li>Your settings, history and caches stay <strong>on your device</strong>.</li>
+  </ul>
+
+  <h2>2. Data stored on your device</h2>
+  <p>The Extension uses Chrome's <code>chrome.storage.local</code> to store, on your device only:</p>
+  <ul>
+    <li><strong>Settings:</strong> languages, font size, position and similar options.</li>
+    <li><strong>Lookup history:</strong> words you looked up and when.</li>
+    <li><strong>Caches:</strong> definitions and translations already fetched, so repeat lookups are instant.</li>
+  </ul>
+  <p>You can clear the history and caches from the Extension popup, or remove everything by uninstalling the Extension. This data is never uploaded by the Extension.</p>
+
+  <h2>3. Data sent to third-party services</h2>
+  <p>Requests are made from your browser, only on the video sites the Extension is enabled for, and contain only the text needed for the feature:</p>
+  <table>
+    <tr><th>Service</th><th>What is sent</th><th>Why</th></tr>
+    <tr><td>Google Translate (<code>translate.googleapis.com</code>)</td><td>The text of subtitle lines shown on the video, and single words you look up</td><td>To show the translated subtitle line and a short meaning of a word</td></tr>
+    <tr><td>Oxford Learner's Dictionaries (<code>oxfordlearnersdictionaries.com</code>)</td><td>An English word</td><td>To fetch its definition, examples and pronunciation audio</td></tr>
+    <tr><td>Mazii (<code>mazii.net</code>)</td><td>A Japanese word</td><td>To fetch its reading, meaning, kanji and examples</td></tr>
+  </table>
+  <p>With the "prefetch" option enabled (the default is to prefetch only after you move the pointer over the subtitles), words from the subtitle line currently shown may be looked up in advance, before you hover over them. You can turn prefetching off in the settings.</p>
+  <p>These requests do not include your name, e-mail address, account details or cookies for those services. Each service handles the text it receives under its own privacy policy.</p>
+
+  <h2>4. Video site pages</h2>
+  <p>On supported video sites the Extension reads the on-screen captions and, where the site offers them, the site's own caption files and transcript, in order to display them. For some sites (for example Udemy) the Extension requests the site's own caption files from that same site, using your existing session with it, the same way the site's own player does. This content is only displayed to you and used for the translation requests above; it is not stored on any server of the Extension.</p>
+
+  <h2>5. Permissions</h2>
+  <ul>
+    <li><strong>storage:</strong> saves settings, history and caches locally.</li>
+    <li><strong>scripting, activeTab:</strong> lets you turn the Extension on for a site you choose from the popup.</li>
+    <li><strong>Optional access to other sites:</strong> requested only when you choose to enable the Extension on a site that is not built in. You can decline.</li>
+    <li><strong>Host access to translate.googleapis.com, oxfordlearnersdictionaries.com and mazii.net:</strong> to make the requests in section 3.</li>
+    <li><strong>Content scripts on listed video sites:</strong> to read captions and draw the bilingual subtitles and transcript panel.</li>
+  </ul>
+
+  <h2>6. Children</h2>
+  <p>The Extension is not directed at children under 13 and does not knowingly collect personal information from anyone.</p>
+
+  <h2>7. Changes to this policy</h2>
+  <p>If this policy changes, the updated version and date will be published on this page.</p>
+
+  <h2>8. Contact</h2>
+  <p>Questions about this policy can be raised by opening an issue in this repository.</p>
+</body>
+</html>
